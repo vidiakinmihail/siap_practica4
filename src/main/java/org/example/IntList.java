@@ -9,10 +9,6 @@ public class IntList {
     // Закрытый массив целых чисел — инкапсуляция
     private final int[] data;
 
-    /**
-     * Конструктор принимает длину массива.
-     * Если длина некорректна (<= 0), выбрасываем стандартное исключение.
-     */
     public IntList(int length) {
         if (length <= 0) {
             throw new IllegalArgumentException("Некорректное значение");
