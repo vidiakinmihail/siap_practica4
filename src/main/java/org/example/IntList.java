@@ -7,9 +7,9 @@ package org.example;
 public class IntList {
 
     // Закрытый массив целых чисел — инкапсуляция
-    private final int[] data;
+    private final int[] data; // никто не может напрямую обратится к сожержимому массива
 
-    public IntList(int length) {
+    public IntList(int length) { // инициализируем массив длины length и заполнямем нулями
         if (length <= 0) {
             throw new IllegalArgumentException("Некорректное значение");
         }
@@ -18,7 +18,6 @@ public class IntList {
 
     /**
      * Запись значения по индексу.
-     * Проверяем индекс на допустимость.
      */
     public void set(int index, int value) {
         if (index < 0 || index >= data.length) {
@@ -30,7 +29,8 @@ public class IntList {
     /**
      * Получение количества элементов.
      */
-    public int size() {
+    public int size()
+    {
         return data.length;
     }
 
